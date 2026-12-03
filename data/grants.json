@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T11:39:52.121498Z",
+  "fetched_at": "2026-12-03T15:43:03.371835Z",
   "grants": [
     {
       "title": "Agriculture and Food Research Initiative Competitive Grants Program Foundational and Applied Science Program",
@@ -130,14 +130,6 @@
       "notes": "Matched: animal detection"
     },
     {
-      "title": "FY26 DRL/IRF Global Request for Statements of Interest",
-      "agency": "Bureau of Democracy Human Rights and Labor",
-      "url": "https://www.grants.gov/search-results-detail/364149",
-      "deadline": "2026-12-07",
-      "source": "Grants.gov",
-      "notes": "Matched: unmanned aircraft"
-    },
-    {
       "title": "Cooperative Agreement for affiliated Partner with Great Rivers Cooperative Ecosystem Studies Unit",
       "agency": "Geological Survey",
       "url": "https://www.grants.gov/search-results-detail/364233",
@@ -210,6 +202,14 @@
       "notes": "Matched: computer vision agriculture"
     },
     {
+      "title": "FSIS FERN Cooperative Agreement Program  - Proficiency Testing",
+      "agency": "Food Safety Inspection Service",
+      "url": "https://www.grants.gov/search-results-detail/364329",
+      "deadline": "2027-01-22",
+      "source": "Grants.gov",
+      "notes": "Matched: agricultural drone"
+    },
+    {
       "title": "Minor Use Minor Species Development of Drugs (R01)",
       "agency": "Food and Drug Administration",
       "url": "https://www.grants.gov/search-results-detail/354573",
@@ -224,6 +224,14 @@
       "deadline": "2027-01-31",
       "source": "Grants.gov",
       "notes": "Matched: agricultural drone"
+    },
+    {
+      "title": "Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER)",
+      "agency": "Advanced Research Projects Agency Energy ",
+      "url": "https://www.grants.gov/search-results-detail/364330",
+      "deadline": "2027-02-02",
+      "source": "Grants.gov",
+      "notes": "Matched: unmanned aircraft"
     },
     {
       "title": "Computer and Information Science and Engineering (CISE): Future Computing Research (Future CoRe)",
@@ -256,14 +264,6 @@
       "deadline": "2027-03-01",
       "source": "Grants.gov",
       "notes": "Matched: precision agriculture"
-    },
-    {
-      "title": "UNITED STATES MILITARY ACADEMY Broad Agency Announcement",
-      "agency": "Dept of the Army -- Materiel Command",
-      "url": "https://www.grants.gov/search-results-detail/325932",
-      "deadline": "2027-03-31",
-      "source": "Grants.gov",
-      "notes": "Matched: unmanned aircraft"
     },
     {
       "title": "Expeditions in Computing",
@@ -394,6 +394,14 @@
       "notes": "Matched: animal detection"
     },
     {
+      "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
+      "agency": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/362278",
+      "deadline": "2028-01-25",
+      "source": "Grants.gov",
+      "notes": "Matched: livestock"
+    },
+    {
       "title": "NHLBI TOPMed: Omics Phenotypes of Heart, Lung, and Blood Disorders (X01 - Clinical Trial Not Allowed)",
       "agency": "National Institutes of Health",
       "url": "https://www.grants.gov/search-results-detail/359942",
@@ -416,6 +424,30 @@
       "deadline": "2029-03-05",
       "source": "Grants.gov",
       "notes": "Matched: precision agriculture"
+    },
+    {
+      "title": "UNITED STATES MILITARY ACADEMY Broad Agency Announcement",
+      "agency": "Dept of the Army -- Materiel Command",
+      "url": "https://www.grants.gov/search-results-detail/325932",
+      "deadline": "2029-03-31",
+      "source": "Grants.gov",
+      "notes": "Matched: unmanned aircraft"
+    },
+    {
+      "title": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)",
+      "agency": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/361394",
+      "deadline": "2029-09-25",
+      "source": "Grants.gov",
+      "notes": "Matched: computer vision agriculture"
+    },
+    {
+      "title": "NEI Center Core Grant for Vision Research (P30 Clinical Trial Not Allowed)",
+      "agency": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/361426",
+      "deadline": "2029-09-25",
+      "source": "Grants.gov",
+      "notes": "Matched: computer vision agriculture"
     },
     {
       "title": "Pancreatic Cancer Detection Consortium: Research Units (U01 Clinical Trial Optional)",
@@ -642,14 +674,6 @@
       "notes": "Matched: agricultural drone"
     },
     {
-      "title": "U.S. Embassy Praia Ambassador&rsquo;s Special Self-Help (SSH) Program",
-      "agency": "U.S. Mission to Cape Verde",
-      "url": "https://www.grants.gov/search-results-detail/325599",
-      "deadline": "",
-      "source": "Grants.gov",
-      "notes": "Matched: agricultural drone"
-    },
-    {
       "title": "Joint Center of Excellence for Advanced Materials Research",
       "agency": "FAA-COE-JAMS",
       "url": "https://www.grants.gov/search-results-detail/39841",
@@ -754,14 +778,6 @@
       "notes": "Matched: computer vision agriculture"
     },
     {
-      "title": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)",
-      "agency": "National Institutes of Health",
-      "url": "https://www.grants.gov/search-results-detail/361394",
-      "deadline": "",
-      "source": "Grants.gov",
-      "notes": "Matched: computer vision agriculture"
-    },
-    {
       "title": "State Veterans Home Construction Grant Program",
       "agency": "Construction of State Home Facilities",
       "url": "https://www.grants.gov/search-results-detail/58617",
@@ -797,14 +813,6 @@
       "title": "ORACLE 3C: Chronic Conditions, Coinfections, and Comorbidities in HIV",
       "agency": "National Institutes of Health",
       "url": "https://www.grants.gov/search-results-detail/361255",
-      "deadline": "",
-      "source": "Grants.gov",
-      "notes": "Matched: computer vision agriculture"
-    },
-    {
-      "title": "Pilot Testing, Implementation, and Evaluation of the Cervical, Breast and Colorectal Cancer Clinical Decision Support Tools",
-      "agency": "Centers for Disease Control and Prevention - ERA",
-      "url": "https://www.grants.gov/search-results-detail/363309",
       "deadline": "",
       "source": "Grants.gov",
       "notes": "Matched: computer vision agriculture"
