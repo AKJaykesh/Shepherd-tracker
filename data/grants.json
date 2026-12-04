@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T15:43:03.371835Z",
+  "fetched_at": "2026-12-04T21:25:03.463199Z",
   "grants": [
     {
       "title": "Agriculture and Food Research Initiative Competitive Grants Program Foundational and Applied Science Program",
@@ -24,14 +24,6 @@
       "deadline": "2027-02-03",
       "source": "Grants.gov",
       "notes": "Matched: livestock, unmanned aircraft, animal detection"
-    },
-    {
-      "title": "Research Facilities Act Program",
-      "agency": "National Institute of Food and Agriculture",
-      "url": "https://www.grants.gov/search-results-detail/364271",
-      "deadline": "2027-03-15",
-      "source": "Grants.gov",
-      "notes": "Matched: agricultural drone, unmanned aircraft, rancher"
     },
     {
       "title": "Tribal Colleges Research Grants Program",
@@ -64,6 +56,14 @@
       "deadline": "2027-01-15",
       "source": "Grants.gov",
       "notes": "Matched: livestock, rancher"
+    },
+    {
+      "title": "Research Facilities Act Program",
+      "agency": "National Institute of Food and Agriculture",
+      "url": "https://www.grants.gov/search-results-detail/364271",
+      "deadline": "2027-03-15",
+      "source": "Grants.gov",
+      "notes": "Matched: agricultural drone, rancher"
     },
     {
       "title": "WaterSMART Cooperative Watershed Management Program",
@@ -104,14 +104,6 @@
       "deadline": "",
       "source": "Grants.gov",
       "notes": "Matched: agricultural drone, unmanned aircraft"
-    },
-    {
-      "title": "Hispanic-Serving Institutions Education Grants Program",
-      "agency": "National Institute of Food and Agriculture",
-      "url": "https://www.grants.gov/search-results-detail/363846",
-      "deadline": "2026-12-03",
-      "source": "Grants.gov",
-      "notes": "Matched: rancher"
     },
     {
       "title": "Specialty Crop Multi-State Grant Program 2026",
@@ -224,6 +216,14 @@
       "deadline": "2027-01-31",
       "source": "Grants.gov",
       "notes": "Matched: agricultural drone"
+    },
+    {
+      "title": "Port of Colombo Digitalization Project",
+      "agency": "Bureau of South and Central Asian Affairs",
+      "url": "https://www.grants.gov/search-results-detail/364308",
+      "deadline": "2027-02-01",
+      "source": "Grants.gov",
+      "notes": "Matched: unmanned aircraft"
     },
     {
       "title": "Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER)",
@@ -434,6 +434,14 @@
       "notes": "Matched: unmanned aircraft"
     },
     {
+      "title": "ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)",
+      "agency": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/359827",
+      "deadline": "2029-05-25",
+      "source": "Grants.gov",
+      "notes": "Matched: precision agriculture"
+    },
+    {
       "title": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)",
       "agency": "National Institutes of Health",
       "url": "https://www.grants.gov/search-results-detail/361394",
@@ -557,14 +565,6 @@
       "title": "Maternal and Pediatric Precision in Therapeutics (MPRINT) Knowledge and Research Coordination Center",
       "agency": "National Institutes of Health",
       "url": "https://www.grants.gov/search-results-detail/360584",
-      "deadline": "",
-      "source": "Grants.gov",
-      "notes": "Matched: precision agriculture"
-    },
-    {
-      "title": "Notice of Intent to Publish a Funding Opportunity Announcement for ClinGen Genomic Curation Expert Panels",
-      "agency": "National Institutes of Health",
-      "url": "https://www.grants.gov/search-results-detail/359827",
       "deadline": "",
       "source": "Grants.gov",
       "notes": "Matched: precision agriculture"
