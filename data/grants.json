@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T10:39:45.652655Z",
+  "fetched_at": "2026-12-16T06:23:26.097403Z",
   "grants": [
     {
       "title": "Agriculture and Food Research Initiative Competitive Grants Program Foundational and Applied Science Program",
@@ -24,14 +24,6 @@
       "deadline": "2027-02-03",
       "source": "Grants.gov",
       "notes": "Matched: livestock, unmanned aircraft, animal detection"
-    },
-    {
-      "title": "Research Facilities Act Program",
-      "agency": "National Institute of Food and Agriculture",
-      "url": "https://www.grants.gov/search-results-detail/364271",
-      "deadline": "2027-03-15",
-      "source": "Grants.gov",
-      "notes": "Matched: agricultural drone, unmanned aircraft, rancher"
     },
     {
       "title": "Tribal Colleges Research Grants Program",
@@ -64,6 +56,14 @@
       "deadline": "2027-01-15",
       "source": "Grants.gov",
       "notes": "Matched: livestock, rancher"
+    },
+    {
+      "title": "Research Facilities Act Program",
+      "agency": "National Institute of Food and Agriculture",
+      "url": "https://www.grants.gov/search-results-detail/364271",
+      "deadline": "2027-03-15",
+      "source": "Grants.gov",
+      "notes": "Matched: agricultural drone, rancher"
     },
     {
       "title": "WaterSMART Cooperative Watershed Management Program",
@@ -144,6 +144,22 @@
       "deadline": "2027-01-11",
       "source": "Grants.gov",
       "notes": "Matched: computer vision agriculture"
+    },
+    {
+      "title": "Solid fuel Oxidation Leveraging Increased power and energy Density by Design (SOLIDD)",
+      "agency": "Advanced Research Projects Agency Energy ",
+      "url": "https://www.grants.gov/search-results-detail/364408",
+      "deadline": "2027-01-19",
+      "source": "Grants.gov",
+      "notes": "Matched: unmanned aircraft"
+    },
+    {
+      "title": "Solid fuel Oxidation Leveraging Increased power and energy Density by Design SBIR/STTR (SOLIDD SBIR/STTR)",
+      "agency": "Advanced Research Projects Agency Energy ",
+      "url": "https://www.grants.gov/search-results-detail/364409",
+      "deadline": "2027-01-19",
+      "source": "Grants.gov",
+      "notes": "Matched: unmanned aircraft"
     },
     {
       "title": "FSIS FERN Cooperative Agreement Program  - Proficiency Testing",
@@ -501,14 +517,6 @@
       "title": "Program to End Modern Slavery Annual Program Statement",
       "agency": "Office to Monitor-Combat Trafficking in Persons",
       "url": "https://www.grants.gov/search-results-detail/363381",
-      "deadline": "2099-01-01",
-      "source": "Grants.gov",
-      "notes": "Matched: unmanned aircraft"
-    },
-    {
-      "title": "Annual Program Statement for U.S. Presentation at International Architecture Biennales",
-      "agency": "Bureau Of Educational and Cultural Affairs",
-      "url": "https://www.grants.gov/search-results-detail/363225",
       "deadline": "2099-01-01",
       "source": "Grants.gov",
       "notes": "Matched: unmanned aircraft"
