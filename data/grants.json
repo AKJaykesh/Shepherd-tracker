@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T19:50:52.307876Z",
+  "fetched_at": "2026-12-23T19:29:49.542699Z",
   "grants": [
     {
       "title": "Agriculture and Food Research Initiative Competitive Grants Program Foundational and Applied Science Program",
@@ -88,6 +88,14 @@
       "deadline": "2027-03-15",
       "source": "Grants.gov",
       "notes": "Matched: agricultural drone, rancher"
+    },
+    {
+      "title": "FY27 Tribal Grant Directed Announcement for the Abandoned Hardrock Mine Reclamation Program",
+      "agency": "Interior Business Center",
+      "url": "https://www.grants.gov/search-results-detail/364474",
+      "deadline": "2027-04-15",
+      "source": "Grants.gov",
+      "notes": "Matched: unmanned aircraft, rancher"
     },
     {
       "title": "WaterSMART Cooperative Watershed Management Program",
@@ -264,14 +272,6 @@
       "deadline": "2027-03-13",
       "source": "Grants.gov",
       "notes": "Matched: predator"
-    },
-    {
-      "title": "FY25 Long Range Broad Agency Announcement (BAA) for Navy and Marine Corps Science and Technology",
-      "agency": "Office of Naval Research",
-      "url": "https://www.grants.gov/search-results-detail/356605",
-      "deadline": "2027-03-31",
-      "source": "Grants.gov",
-      "notes": "Matched: unmanned aircraft"
     },
     {
       "title": "Expeditions in Computing",
