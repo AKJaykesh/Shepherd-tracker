@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T23:15:22.296451Z",
+  "fetched_at": "2026-12-29T20:39:56.440973Z",
   "grants": [
     {
       "title": "Agriculture and Food Research Initiative Competitive Grants Program Foundational and Applied Science Program",
@@ -248,6 +248,14 @@
       "deadline": "2027-02-14",
       "source": "Grants.gov",
       "notes": "Matched: livestock"
+    },
+    {
+      "title": "Enhancing Budget Management and Transparency in Iraq",
+      "agency": "Bureau of Near Eastern Affairs",
+      "url": "https://www.grants.gov/search-results-detail/364486",
+      "deadline": "2027-02-19",
+      "source": "Grants.gov",
+      "notes": "Matched: unmanned aircraft"
     },
     {
       "title": "Accelerating Discovery through Partnered Research with All of Us to Analyze Participant Biospecimens (X01 Clinical Trial Not Allowed)",
@@ -517,14 +525,6 @@
       "title": "TIP Office International Programs to Combat Human Trafficking Annual Program Statement",
       "agency": "Office to Monitor-Combat Trafficking in Persons",
       "url": "https://www.grants.gov/search-results-detail/363384",
-      "deadline": "2099-01-01",
-      "source": "Grants.gov",
-      "notes": "Matched: unmanned aircraft"
-    },
-    {
-      "title": "Program to End Modern Slavery Annual Program Statement",
-      "agency": "Office to Monitor-Combat Trafficking in Persons",
-      "url": "https://www.grants.gov/search-results-detail/363381",
       "deadline": "2099-01-01",
       "source": "Grants.gov",
       "notes": "Matched: unmanned aircraft"
