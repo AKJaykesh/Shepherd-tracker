@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T20:43:25.301490Z",
+  "fetched_at": "2027-01-02T18:53:09.329950Z",
   "grants": [
     {
       "title": "Organic Certification Cost Share Program",
@@ -106,14 +106,6 @@
       "notes": "Matched: livestock, animal detection"
     },
     {
-      "title": "ERDC Broad Agency Announcement",
-      "agency": "Engineer Research and Development Center",
-      "url": "https://www.grants.gov/search-results-detail/361080",
-      "deadline": "2027-01-01",
-      "source": "Grants.gov",
-      "notes": "Matched: computer vision agriculture"
-    },
-    {
       "title": "Harvest to Hallways: National School Lunch Program, Equipment Assistance Grants",
       "agency": "Food and Nutrition Service",
       "url": "https://www.grants.gov/search-results-detail/364164",
@@ -152,6 +144,14 @@
       "deadline": "2027-01-22",
       "source": "Grants.gov",
       "notes": "Matched: agricultural drone"
+    },
+    {
+      "title": "Security, Privacy, and Trust in Cyberspace (NSF SaTC)",
+      "agency": "U.S. National Science Foundation",
+      "url": "https://www.grants.gov/search-results-detail/357554",
+      "deadline": "2027-01-25",
+      "source": "Grants.gov",
+      "notes": "Matched: computer vision agriculture"
     },
     {
       "title": "Minor Use Minor Species Development of Drugs (R01)",
